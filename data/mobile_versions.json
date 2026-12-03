@@ -167,14 +167,6 @@
       "valid_upto": "2126-11-30",
       "message": "Version 2.0.0 (Build 52) is now available with new features and improvements. Please update to continue using the app.",
       "active_flag": "Y"
-    },
-    {
-      "sno": 22,
-      "version": "2.0.0",
-      "build_number": 53,
-      "valid_upto": "2126-11-30",
-      "message": "Version 2.0.0 (Build 53) is now available with a faster home screen load and layout fixes. Please update to continue using the app.",
-      "active_flag": "Y"
     }
   ]
 }

@@ -1,0 +1,4 @@
+{
+  "dynamic_price_refresh_enabled": "Y",
+  "refresh_interval_minutes": 10
+}
